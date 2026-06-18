@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UVS_WPF_Assignment", "UVS_WPF_Assignment\UVS_WPF_Assignment.csproj", "{D7927213-AE98-49B2-BB37-2A83B7B19313}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UVS_WPF_Assignment.Tests", "UVS_WPF_Assignment.Tests\UVS_WPF_Assignment.Tests.csproj", "{31B33AD4-2F96-46DF-BE1E-CB55E35CBFE2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7927213-AE98-49B2-BB37-2A83B7B19313}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7927213-AE98-49B2-BB37-2A83B7B19313}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7927213-AE98-49B2-BB37-2A83B7B19313}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7927213-AE98-49B2-BB37-2A83B7B19313}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31B33AD4-2F96-46DF-BE1E-CB55E35CBFE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31B33AD4-2F96-46DF-BE1E-CB55E35CBFE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31B33AD4-2F96-46DF-BE1E-CB55E35CBFE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31B33AD4-2F96-46DF-BE1E-CB55E35CBFE2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7257027-7179-4031-85D4-C3A6336E855A}
+	EndGlobalSection
+EndGlobal
